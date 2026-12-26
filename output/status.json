@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 19:44:30",
+  "updated_at": "2026-12-26 16:17:36",
   "repo": "loveedu23/my-tvbox-v2",
   "vod_sources": [
     {
@@ -48,9 +48,8 @@
       "id": "junge",
       "name": "俊哥",
       "ok": true,
-      "used_url": "(缓存)",
-      "error": "500 Server Error: Internal Server Error for url: http://home.jundie.top:81/top98.json",
-      "cached": true
+      "used_url": "http://home.jundie.top:81/top98.json",
+      "error": null
     },
     {
       "id": "eyh",
@@ -143,5 +142,5 @@
   "vodtv_total": 38,
   "live_ok": 13,
   "live_total": 14,
-  "live_channels": 4389
+  "live_channels": 4433
 }

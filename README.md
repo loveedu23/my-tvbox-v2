@@ -60,7 +60,7 @@ output/             自动生成的输出文件
 本项目仅用于学习交流，聚合的接口资源来自互联网公开分享，版权归原作者所有，请勿商用。
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-24 19:46:19（北京时间）
+> 🔄 最近更新：2026-12-26 16:19:36（北京时间）
 
 ### 点播源（15/19 成功）
 
@@ -72,7 +72,7 @@ output/             自动生成的输出文件
 | 王二小 | ✅ 成功 | `https://d.kstore.dev/download/9280/wex.json` |
 | 老刘备 | ✅ 成功 | `https://raw.liucn.cc/box/m.json` |
 | 小马 | ✅ 成功 | `https://szyyds.cn/tv/x.json` |
-| 俊哥 | 📦 缓存 | 上次成功配置 |
+| 俊哥 | ✅ 成功 | `http://home.jundie.top:81/top98.json` |
 | 二月红 | ✅ 成功 | `https://700sjro44343.vicp.fun/eggp/0211/tv.json` |
 | 潇洒 | ✅ 成功 | `https://qist.wyfc.qzz.io/xiaosa/api.json` |
 | 牛二 | ✅ 成功 | `https://9280.kstore.space/newwex.json` |
@@ -90,6 +90,6 @@ output/             自动生成的输出文件
 
 可用 API 源已自动转为 TVBox site 条目合并进 tvbox.json。
 
-### 直播源（13/14 成功，4389 频道）
+### 直播源（13/14 成功，4433 频道）
 
 <!-- STATUS_END -->
